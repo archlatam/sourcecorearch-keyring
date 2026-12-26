@@ -2,13 +2,13 @@ pkgbase = sourcecorearch-keyring
 	pkgdesc = SourceCoreArch / ArchLatam PGP keyring
 	pkgver = 2026.12.25
 	pkgrel = 2
-	url = https://github.com
+	url = https://github.com/archlatam/sourcecorearch-keyring
 	install = sourcecorearch-keyring.install
 	arch = any
 	license = GPL-3.0-or-later
 	source = sourcecorearch.gpg
 	source = sourcecorearch-trusted
-	sha256sums = SKIP
-	sha256sums = SKIP
+	sha256sums = 7664edcb10447634988096b4be2d77390eaef80fa1081f2e699844c183891b5f
+	sha256sums = d6d8f81b3c9d8f8c637a3615cd7105b24bb5676ef3ee8f1cdb275cae07b63cc3
 
 pkgname = sourcecorearch-keyring
